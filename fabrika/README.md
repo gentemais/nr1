@@ -19,7 +19,7 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 1. **Logo oficial da Fabrika** em vetor: hoje o topo e o rodapé imitam o logo em texto (FABRIKA turquesa com o K em magenta, como no folder de 2024). Salvar o vetor como `assets/img/logo-fabrika.svg` e trocar no `index.html`.
 2. **Fotos reais** do Circuito Mulher e do Congresso da Saúde: os cards usam composição tipográfica nas cores da marca por enquanto.
 3. **Direitos das fotos de 2026**: o dossiê pede confirmar com o fotógrafo.
-4. **Circuito Mulher**: o cronograma do IMAC assina como "realização do Instituto Muito Além de Cinderelas, idealizada por Tati Souza". O site diz "idealizado por Tati Souza, em parceria com o IMAC". Confirmar a assinatura certa.
+4. **Circuito Mulher**: assinatura confirmada pela Tati: realização da Fabrika e do IMAC, idealizada por Tati Souza.
 5. **Instagram da Fabrika**: não encontrei. Contatos, endereço e CNPJ confirmados pela Tati em 28/11/2026.
 6. **Números** "+50 edições" e "+150 especialistas" vêm do mídia kit e da apresentação do Circuito; confirmar se a Tati quer usar assim.
 7. **Outros nomes do casting**: só a Tati aparece com nome. Incluir outros palestrantes quando estiverem confirmados.
