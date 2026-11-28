@@ -49,9 +49,9 @@ h1 em, h2 em { font-style: normal; color: var(--turquesa); }
 .topo.is-solido { background: rgba(25,25,25,.96); box-shadow: 0 4px 20px rgba(0,0,0,.25); }
 .topo__in { display: flex; align-items: center; justify-content: space-between; height: 76px; }
 .logo { text-decoration: none; color: var(--branco); display: flex; flex-direction: column; line-height: 1; }
-.logo__marca { font-weight: 900; font-size: 1.7rem; letter-spacing: -.04em; }
-.logo__marca::after { content: "."; color: var(--magenta); }
-.logo__sub { font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--turquesa); margin-top: .25rem; }
+.logo__marca { font-weight: 900; font-size: 1.6rem; letter-spacing: -.01em; color: var(--turquesa); }
+.logo__k { color: var(--magenta); }
+.logo__sub { font-size: .66rem; letter-spacing: .2em; font-weight: 400; color: #e0e0e0; margin-top: .3rem; }
 .menu { display: flex; align-items: center; gap: 1.6rem; }
 .menu a { color: var(--branco); text-decoration: none; font-weight: 600; font-size: .9rem; }
 .menu a:not(.btn):hover { color: var(--turquesa); }
@@ -160,6 +160,14 @@ h1 em, h2 em { font-style: normal; color: var(--turquesa); }
 .passos h3 { margin-bottom: .4rem; }
 .passos p { color: var(--suave); font-size: .93rem; }
 
+.cases { margin-top: 3.5rem; }
+.cases__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.cases article { background: var(--branco); border-radius: var(--raio); padding: 1.4rem; border-top: 4px solid var(--magenta); }
+.cases h3 { font-size: 1.02rem; margin-bottom: .4rem; }
+.cases p { color: var(--suave); font-size: .9rem; }
+@media (max-width: 1000px) { .cases__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .cases__grid { grid-template-columns: 1fr; } }
+
 /* Depoimentos */
 .depos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
 .depos figure { border: 1px solid #e5e5e5; border-radius: var(--raio); padding: 1.8rem; position: relative; }
@@ -175,7 +183,7 @@ h1 em, h2 em { font-style: normal; color: var(--turquesa); }
 
 /* Contato */
 .contato__lista { list-style: none; margin-top: 1.6rem; display: grid; gap: .7rem; }
-.contato__lista b { display: inline-block; min-width: 120px; color: var(--magenta); }
+.contato__lista b { display: inline-block; min-width: 100px; color: var(--magenta); }
 .contato__lista a { font-weight: 700; }
 .form { background: var(--cinza); border-radius: 22px; padding: 2rem; display: grid; gap: 1rem; }
 .form label { display: grid; gap: .35rem; font-weight: 700; font-size: .85rem; }
@@ -186,7 +194,7 @@ h1 em, h2 em { font-style: normal; color: var(--turquesa); }
 /* Rodapé */
 .rodape { background: var(--carvao); color: #bdbdbd; padding: 3rem 0; font-size: .9rem; }
 .rodape__in { display: grid; grid-template-columns: 1fr auto auto; gap: 2rem; align-items: center; }
-.rodape .logo__marca { color: var(--branco); font-size: 1.5rem; }
+.rodape .logo__marca { font-size: 1.5rem; }
 .rodape nav { display: flex; flex-wrap: wrap; gap: 1.2rem; }
 .rodape nav a { text-decoration: none; }
 .rodape nav a:hover { color: var(--turquesa); }
