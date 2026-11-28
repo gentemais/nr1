@@ -20,8 +20,8 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 2. **Fotos**: Circuito Mulher 2025 e Congresso da Saúde 2025 enviadas pela Tati e aplicadas (marcas d'água recortadas nas fotos do Congresso).
 3. **Direitos das fotos de 2026**: o dossiê pede confirmar com o fotógrafo.
 4. **Circuito Mulher**: assinatura confirmada pela Tati: realização da Fabrika e do IMAC, idealizada por Tati Souza.
-5. **Instagram da Fabrika**: não encontrei. Contatos, endereço e CNPJ confirmados pela Tati em 28/11/2026.
+5. **Contatos e redes**: contatos, endereço, CNPJ e redes (Instagram, LinkedIn, YouTube, Facebook, Sympla) confirmados pela Tati em 28/11/2026.
 6. **Números** "+50 edições" e "+150 especialistas" vêm do mídia kit e da apresentação do Circuito; confirmar se a Tati quer usar assim.
-7. **Outros nomes do casting**: só a Tati aparece com nome. Incluir outros palestrantes quando estiverem confirmados.
+7. **Outros nomes do casting**: por decisão da Tati, fica só ela por enquanto; a Fabrika vai contatar os palestrantes que quiserem entrar no casting.
 8. **Frases novas** (títulos de seção, como "Duas frentes, um mesmo palco") seguem a regra "Tati valida".
 9. **Cases** (PEIEX/ApexBrasil e Jornada de Transformação Digital) vieram do folder de 2024; confirmar se podem continuar no site.
