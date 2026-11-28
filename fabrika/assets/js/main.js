@@ -25,5 +25,5 @@ Nome: ${d.get('nome')}
 Empresa: ${d.get('empresa')}
 Interesse: ${d.get('interesse')}
 Evento: ${d.get('evento') || '-'}`;
-  window.open('https://wa.me/5514996658272?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  window.open('https://wa.me/5514991723279?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 });
