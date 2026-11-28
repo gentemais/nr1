@@ -27,3 +27,27 @@ Interesse: ${d.get('interesse')}
 Evento: ${d.get('evento') || '-'}`;
   window.open('https://wa.me/5514991723279?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 });
+
+// Revela os blocos ao rolar a página
+const revelas = document.querySelectorAll('.revela');
+if ('IntersectionObserver' in window) {
+  const obs = new IntersectionObserver((entradas) => {
+    entradas.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add('visivel'); obs.unobserve(en.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  revelas.forEach(el => obs.observe(el));
+} else {
+  revelas.forEach(el => el.classList.add('visivel'));
+}
+
+// Galeria: setas e teclado
+const trilho = document.getElementById('trilho');
+const passo = () => (trilho.querySelector('figure')?.offsetWidth || 400) + 16;
+document.querySelectorAll('.seta').forEach(s => s.addEventListener('click', () => {
+  trilho.scrollBy({ left: passo() * Number(s.dataset.dir), behavior: 'smooth' });
+}));
+trilho.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight') { e.preventDefault(); trilho.scrollBy({ left: passo(), behavior: 'smooth' }); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); trilho.scrollBy({ left: -passo(), behavior: 'smooth' }); }
+});

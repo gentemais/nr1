@@ -13,10 +13,12 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 - Dossiê de comunicação do Congerhi 2027 (datas, tema, slogan, números de 2026, patrocinadores de 2026, contatos).
 - Apresentação do Circuito Mulher 2026 e mídia kit do MOVA 15ª edição.
 - Folder Fabrika 2024 (contatos, endereço, cases, tipos de convenção).
-- Fotos reais publicadas em congerhi.com.br (CONGERHI 2026).
+- Fotos reais publicadas em congerhi.com.br (CONGERHI 2026) e seminariomova.com.br (MOVA 14ª edição, só fotos reais em JPEG; marcas d'água recortadas).
+- Patrocinadores: página do CONGERHI 2026 (congerhi.com.br/2026) e dossiê do Congerhi 2027.
+- Visual: inspirado no site do MOVA (fundo carvão, faixas off-white, tipografia grande, um acento forte).
 
 ## Pendências antes de publicar
-1. **Logo**: logo oficial aplicado (convertido do arquivo .ai enviado pela Tati: `assets/img/logo-fabrika.svg` colorido e `logo-fabrika-branco.svg` para fundo escuro).
+1. **Logo**: logo oficial colorido (turquesa #2BB6BD, pink #E7246D, magenta #B6428A), extraído da folha de marca enviada pela Tati: `assets/img/logo-fabrika.svg`.
 2. **Fotos**: Circuito Mulher 2025 e Congresso da Saúde 2025 enviadas pela Tati e aplicadas (marcas d'água recortadas nas fotos do Congresso).
 3. **Fotos**: uso das fotos do fotógrafo (Germano) liberado pela Tati.
 4. **Circuito Mulher**: assinatura confirmada pela Tati: realização da Fabrika e do IMAC, idealizada por Tati Souza.
@@ -24,4 +26,5 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 6. **Números**: edições confirmadas pela Tati: CONGERHI 11, Circuito Mulher 10, Congresso da Saúde 2, MOVA 14 (total 37). "+150 especialistas" vem da apresentação do Circuito.
 7. **Outros nomes do casting**: por decisão da Tati, fica só ela por enquanto; a Fabrika vai contatar os palestrantes que quiserem entrar no casting.
 8. **Frases novas** (títulos de seção, como "Duas frentes, um mesmo palco") seguem a regra "Tati valida".
+10. **Patrocinadores**: lista reunida da página do CONGERHI 2026 e do dossiê 2027; conferir se falta alguma marca de edições anteriores.
 9. **Cases** de eventos de clientes (PEIEX/ApexBrasil, Jornada de Transformação Digital): mantidos, confirmado pela Tati.
