@@ -97,7 +97,7 @@ h1 em, h2 em { font-style: normal; color: var(--turquesa); }
 /* Sem foto aprovada ainda: composição tipográfica nas cores da Fabrika. Trocar por foto real quando houver. */
 .evento--circuito .evento__foto { background-image: linear-gradient(0deg, rgba(25,25,25,.25), transparent), url("../img/circuito-grupo-2025.jpg"); }
 .evento--saude .evento__foto { background-image: linear-gradient(0deg, rgba(25,25,25,.25), transparent), url("../img/saude-palco-2025.jpg"); }
-.evento--mova .evento__foto { background-image: linear-gradient(0deg, rgba(25,25,25,.35), transparent), url("../img/tati-plateia.jpg"); }
+.evento--mova .evento__foto { background-image: linear-gradient(0deg, rgba(25,25,25,.25), transparent), url("../img/mova-tati.jpg"); background-position: 30% center; }
 .evento__txt { padding: clamp(1.8rem, 4vw, 3rem); display: flex; flex-direction: column; justify-content: center; }
 .evento__tag { font-size: .75rem; text-transform: uppercase; letter-spacing: .14em; color: var(--turquesa); font-weight: 700; }
 .evento h3 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); margin: .4rem 0 .2rem; }

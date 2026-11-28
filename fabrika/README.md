@@ -18,10 +18,10 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 ## Pendências antes de publicar
 1. **Logo**: logo oficial aplicado (convertido do arquivo .ai enviado pela Tati: `assets/img/logo-fabrika.svg` colorido e `logo-fabrika-branco.svg` para fundo escuro).
 2. **Fotos**: Circuito Mulher 2025 e Congresso da Saúde 2025 enviadas pela Tati e aplicadas (marcas d'água recortadas nas fotos do Congresso).
-3. **Direitos das fotos de 2026**: o dossiê pede confirmar com o fotógrafo.
+3. **Fotos**: uso das fotos do fotógrafo (Germano) liberado pela Tati.
 4. **Circuito Mulher**: assinatura confirmada pela Tati: realização da Fabrika e do IMAC, idealizada por Tati Souza.
 5. **Contatos e redes**: contatos, endereço, CNPJ e redes (Instagram, LinkedIn, YouTube, Facebook, Sympla) confirmados pela Tati em 28/11/2026.
-6. **Números** "+50 edições" e "+150 especialistas" vêm do mídia kit e da apresentação do Circuito; confirmar se a Tati quer usar assim.
+6. **Números**: edições confirmadas pela Tati: CONGERHI 11, Circuito Mulher 10, Congresso da Saúde 2, MOVA 14 (total 37). "+150 especialistas" vem da apresentação do Circuito.
 7. **Outros nomes do casting**: por decisão da Tati, fica só ela por enquanto; a Fabrika vai contatar os palestrantes que quiserem entrar no casting.
 8. **Frases novas** (títulos de seção, como "Duas frentes, um mesmo palco") seguem a regra "Tati valida".
-9. **Cases** (PEIEX/ApexBrasil e Jornada de Transformação Digital) vieram do folder de 2024; confirmar se podem continuar no site.
+9. **Cases** de eventos de clientes (PEIEX/ApexBrasil, Jornada de Transformação Digital): mantidos, confirmado pela Tati.
