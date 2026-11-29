@@ -14,7 +14,8 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 - Apresentação do Circuito Mulher 2026 e mídia kit do MOVA 15ª edição.
 - Folder Fabrika 2024 (contatos, endereço, cases, tipos de convenção).
 - Fotos reais publicadas em congerhi.com.br (CONGERHI 2026) e seminariomova.com.br (MOVA 14ª edição, só fotos reais em JPEG; marcas d'água recortadas).
-- Patrocinadores: página do CONGERHI 2026 (congerhi.com.br/2026) e dossiê do Congerhi 2027.
+- Patrocinadores e fotos do CONGERHI: Mídia Kit Patrocinador CONGERHI 2027.
+- Cases: página de cases do site atual (fabrikaproducoeseeventos.com.br/cases).
 - Visual: inspirado no site do MOVA (fundo carvão, faixas off-white, tipografia grande, um acento forte).
 
 ## Pendências antes de publicar
@@ -26,5 +27,5 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 6. **Números**: edições confirmadas pela Tati: CONGERHI 11, Circuito Mulher 10, Congresso da Saúde 2, MOVA 14 (total 37). "+150 especialistas" vem da apresentação do Circuito.
 7. **Outros nomes do casting**: por decisão da Tati, fica só ela por enquanto; a Fabrika vai contatar os palestrantes que quiserem entrar no casting.
 8. **Frases novas** (títulos de seção, como "Duas frentes, um mesmo palco") seguem a regra "Tati valida".
-10. **Patrocinadores**: lista reunida da página do CONGERHI 2026 e do dossiê 2027; conferir se falta alguma marca de edições anteriores.
+10. **Patrocinadores**: logos brancos e fotos do Mídia Kit Patrocinador CONGERHI 2027 enviado pela Tati. Cotas não aparecem no site (cada evento tem as suas).
 9. **Cases** de eventos de clientes (PEIEX/ApexBrasil, Jornada de Transformação Digital): mantidos, confirmado pela Tati.
