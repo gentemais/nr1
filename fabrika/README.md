@@ -15,7 +15,7 @@ Site estático de uma página (HTML, CSS e JS, sem build). Para ver, abra `index
 - Folder Fabrika 2024 (contatos, endereço, cases, tipos de convenção).
 - Fotos reais publicadas em congerhi.com.br (CONGERHI 2026) e seminariomova.com.br (MOVA 14ª edição, só fotos reais em JPEG; marcas d'água recortadas).
 - Patrocinadores e fotos do CONGERHI: Mídia Kit Patrocinador CONGERHI 2027.
-- Cases: página de cases do site atual (fabrikaproducoeseeventos.com.br/cases).
+- Clientes ("Quem já é Fabrika") e Produções (10 vídeos do YouTube): site atual, home, página de cases e página de produções.
 - Visual: inspirado no site do MOVA (fundo carvão, faixas off-white, tipografia grande, um acento forte).
 
 ## Pendências antes de publicar
