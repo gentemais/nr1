@@ -3,6 +3,11 @@
 O site é estático (HTML, CSS, JS e imagens). Não precisa de banco de dados, PHP ou Node.
 Este passo a passo considera uma VPS com Ubuntu e Nginx. Troque `IP_DA_VPS` pelo IP real.
 
+## Atalho: script automático
+
+Na VPS, como root, rode `bash instalar.sh` (arquivo `deploy/instalar.sh`). Ele faz os passos 1 a 3.
+Depois de apontar o DNS (passo 4), rode `bash instalar.sh https` para o passo 5.
+
 ## 1. Preparar a VPS (uma vez só)
 
 ```bash
