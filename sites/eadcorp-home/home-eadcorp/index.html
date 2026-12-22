@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EADCorp | Universidade corporativa com a sua marca</title>
+<meta name="description" content="A academia de treinamento da sua empresa, com a sua marca. Cursos de NR com certificado, relatórios para o RH e implantação em 7 dias. Do Grupo Gente Mais.">
+<link rel="canonical" href="https://eadcorp.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eadcorp.com.br/">
+<meta property="og:title" content="EADCorp | A academia de treinamento da sua empresa, com a sua marca">
+<meta property="og:description" content="Cursos de NR com certificado, relatórios para o RH e implantação em 7 dias. Do Grupo Gente Mais.">
+<meta property="og:image" content="https://eadcorp.com.br/img/aluno-inicio.jpg">
+<meta name="theme-color" content="#0C3030">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="img/simbolo.png">
+<style>
+:root{color-scheme:light dark;--deep:#0C3030;--mid:#164240;--teal:light-dark(#4E7F34,#A9D27A);--soft:#86B05E;--lime:#C3E78C;--bg:light-dark(#F3F7F6,#0a2424);--card:light-dark(#ffffff,#123634);--ink:light-dark(#0C3030,#e9f1ee);--mute:light-dark(#4a5a57,#a9bdb8);--line:light-dark(#d6e2dd,#24504b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(26px,3.3vw,38px)}h3{font-size:19px;line-height:1.3;font-weight:700;letter-spacing:0}
+p{margin:0 0 1em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.draft{background:var(--lime);color:var(--deep);text-align:center;font-size:13.5px;padding:8px 16px;font-weight:600}
+.dark{background:var(--deep);color:#eef5f4}
+.dark p{color:#cfe1df}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);border-bottom:1px solid #1d4644}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav img{height:26px;width:auto}nav img.ead{height:40px}
+nav .sep{width:1px;height:28px;background:#2e5a55}
+nav .links{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+nav .links a{color:#cfe1df;text-decoration:none;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15.5px}
+.btn.main{background:var(--lime);color:var(--deep)}
+.btn.ghost{border:1.5px solid var(--soft);color:#eef5f4}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.kick{color:var(--lime);font-weight:700;margin-bottom:14px;font-size:16px}
+.hero p.lead{font-size:18px;max-width:34em;margin-bottom:.6em}
+.band.hero{padding-block:clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(30px,4vw,44px)}
+.hero .ctas{margin-top:20px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.shot{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid #2e5a55;background:#fff}
+
+.facts{background:var(--mid);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.facts b{display:block;font-size:clamp(32px,4.4vw,48px);font-weight:600;line-height:1;color:var(--lime);margin-bottom:8px}
+.facts span{color:#e1efee}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.split.rev>:first-child{order:2}
+ul.check{list-style:none;padding:0;margin:18px 0 0}
+ul.check li{padding:10px 0 10px 34px;position:relative;border-top:1px solid var(--line)}
+ul.check li::before{content:"";position:absolute;left:4px;top:16px;width:14px;height:8px;border-left:3px solid var(--teal);border-bottom:3px solid var(--teal);transform:rotate(-45deg)}
+.dark ul.check li{border-color:#1d4644}.dark ul.check li::before{border-color:var(--lime)}
+.eyebrow{color:var(--teal);font-weight:700;margin-bottom:10px}
+.dark .eyebrow{color:var(--lime)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.box h3{margin-bottom:6px}
+.box p{margin:0;color:var(--mute);font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px;counter-reset:s}
+.steps div{counter-increment:s;padding-top:8px}
+.steps div::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--lime);color:var(--deep);font-weight:800;font-size:19px;margin-bottom:14px}
+.steps p{color:#cfe1df;font-size:15.5px;margin:0}
+.final{text-align:center}
+.final .wrap{max-width:760px}
+.final .ctas{justify-content:center}
+.small{font-size:14px;color:var(--mute)}
+footer{background:#071f1f;color:#a9bdb8;font-size:14.5px;padding-block:clamp(44px,5vw,64px) 28px!important}
+footer a{text-decoration:none;color:#c9d8d4}
+footer a:hover{color:var(--lime)}
+footer a:focus-visible{outline:2px solid var(--lime);outline-offset:2px;border-radius:4px}
+.fcols{display:grid;grid-template-columns:1.3fr 1fr 1.2fr 1.3fr;gap:32px}
+.fbrand img{height:40px;width:auto}
+.fbrand p{margin:16px 0 18px;max-width:18em}
+footer h4{margin:6px 0 16px;color:var(--soft);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.social{display:flex;gap:10px}
+.social a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#0f2d2c}
+.social svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.social .dot{fill:currentColor;stroke:none}
+.group{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:13px}
+.group img{height:22px;width:auto}
+.fcontact p{margin:0 0 10px}
+.fcontact hr{border:0;border-top:1px solid #1d4644;margin:14px 0}
+.fcontact .hours{font-size:13px;margin-top:14px}
+.fbottom{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;border-top:1px solid #1d4644;margin-top:40px;padding-top:22px;font-size:13px}
+.flinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.flinks .top{border:1px solid #2e5a55;border-radius:999px;padding:7px 14px}
+@media(max-width:960px){.fcols{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.fcols{grid-template-columns:minmax(0,1fr)}}
+.tbc{display:inline-block;background:var(--lime);color:var(--deep);font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.offer{display:inline-block;margin:10px 0 0;padding:10px 16px;border-radius:12px;background:#164240;border:1px solid var(--soft);color:#eef5f4!important;font-size:16.5px}
+.offer b{color:var(--lime)}
+.box.hl{background:var(--deep);border-color:var(--soft)}
+.box.hl h3{color:var(--lime)}
+.box.hl p{color:#cfe1df}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.plan .price{font-size:20px;font-weight:700;color:var(--teal);margin:4px 0 10px;line-height:1.3}
+.plan p{color:var(--mute);font-size:15.5px}
+.plan ul{margin:12px 0 0;padding-left:18px;font-size:15px}
+.plan.hl{background:var(--deep);border-color:var(--soft);color:#eef5f4}
+.plan.hl h3,.plan.hl .price{color:var(--lime)}
+.plan.hl p{color:#cfe1df}
+@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
+.acads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:24px}
+.acads figure{margin:0}
+.acads .shot{box-shadow:0 14px 36px rgba(0,0,0,.14);border-color:var(--line)}
+.acads figcaption{margin-top:12px;display:grid;gap:2px;font-size:14px;color:var(--mute)}
+.acads figcaption b{color:var(--ink);font-size:15.5px}
+@media(max-width:860px){.acads{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:560px){.acads{grid-template-columns:minmax(0,1fr)}}
+.pain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.pain div{border-left:3px solid var(--teal);padding:4px 0 4px 18px}
+.pain p{margin:0;color:var(--mute)}
+.clients{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.clients .box b{display:block;font-size:18px;color:var(--ink);margin-bottom:4px;overflow-wrap:anywhere}
+.faq{margin-top:24px;max-width:860px}
+.faq details{border-top:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px;font-size:17px}
+.faq summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.faq p{color:var(--mute)}
+form.lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left;margin-top:24px}
+form.lead label{display:grid;gap:6px;font-weight:600;font-size:15px}
+form.lead input,form.lead select{font:inherit;font-size:16px;min-height:46px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+form.lead input:focus-visible,form.lead select:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
+form.lead .full{grid-column:1/-1}
+form.lead button{border:0;cursor:pointer;font-family:inherit}
+@media(max-width:860px){.pain,.clients{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){form.lead{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}.split.rev>:first-child{order:0}.grid3{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links a.hide{display:none}.hero .shot{transform:none}}
+@media(max-width:560px){.facts .wrap{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}nav .sep,nav .lg{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <img class="ead" src="img/logo-eadcorp-horizontal.png" alt="EADCorp, universidade corporativa" width="900" height="233"><span class="sep"></span><img class="lg" src="img/logo-gentemais-branco.png" alt="Gente Mais Consultoria e Treinamento">
+  <div class="links"><a class="hide" href="#aprender">Como funciona</a><a class="hide" href="#rh">Para o RH</a><a class="hide" href="#contratar">Como contratar</a><a href="https://eadcorp.com.br/entrar">Entrar</a><a class="btn main" href="#contato">Agendar demonstração</a></div>
+</div></nav>
+
+<header class="band dark hero"><div class="wrap">
+  <div>
+    <p class="kick">Educação corporativa do Grupo Gente Mais</p>
+    <h1>A academia de treinamento da sua empresa, com a sua marca.</h1>
+    <p class="lead">O colaborador aprende de verdade, do campo ao escritório. O RH acompanha tudo, curso por curso.</p>
+    <div class="ctas"><a class="btn main" href="#contato">Agendar demonstração</a><a class="btn ghost" href="#aprender">Ver como funciona</a></div>
+    <p class="offer" style="margin-top:20px"><b>Usa os cursos de NR?</b> A plataforma vem sem implantação e sem mensalidade.</p>
+    <p style="margin-top:18px;font-size:14.5px">A EADCorp é a evolução da Gente Mais Digital.</p>
+  </div>
+  <div class="shot"><img src="img/aluno-inicio.jpg" alt="Tela inicial do aluno na EADCorp, com o painel Seu próximo passo começa com você" width="1500" height="664"></div>
+</div></header>
+
+<section class="band facts"><div class="wrap">
+  <div><b>17 anos</b><span>de Gente Mais formando líderes e equipes</span></div>
+  <div><b>+30 mil</b><span>alunos atendidos pela Gente Mais Digital</span></div>
+  <div><b>+60 cursos</b><span>prontos para liberar à sua equipe</span></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">O que muda</p>
+  <h2>Treinar a equipe não deveria depender de planilha e sorte.</h2>
+  <div class="pain">
+    <div><h3>A planilha de quem fez</h3><p>Lista de presença, e-mails e versões diferentes do mesmo controle. Na hora de consultar, ninguém confia no número.</p></div>
+    <div><h3>O certificado que some</h3><p>A fiscalização ou a auditoria pede, e o certificado de NR está numa pasta que ninguém acha, ou já venceu.</p></div>
+    <div><h3>O vídeo rodando numa aba</h3><p>O curso foi concluído, mas o conteúdo não chegou. No dia seguinte, a equipe trabalha do mesmo jeito.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap split">
+  <div>
+    <p class="eyebrow">Sua academia</p>
+    <h2>O colaborador entra na academia da empresa dele.</h2>
+    <p>Cada cliente recebe um endereço próprio, como suaempresa.eadcorp.com.br, com logo, cores e fonte da marca. A nossa equipe configura tudo, inclusive as cores do certificado.</p>
+    <ul class="check">
+      <li>Endereço próprio com cadeado de segurança (HTTPS)</li>
+      <li>Logo e cores da empresa na entrada e dentro da plataforma</li>
+      <li>Só os cursos que a sua empresa escolher</li>
+    </ul>
+  </div>
+  <figure style="margin:0"><div class="shot"><img src="img/ac-muitoalemdecinderelas.jpg" alt="Tela de entrada da Academia Muito Além de Cinderelas, com o logo e as cores do IMAC" loading="lazy" width="1600" height="1000"></div><figcaption class="small" style="margin-top:12px">Academia Muito Além de Cinderelas, do IMAC · muitoalemdecinderelas.eadcorp.com.br</figcaption></figure>
+</div></section>
+
+<section class="band dark" id="aprender"><div class="wrap split rev">
+  <div>
+    <p class="eyebrow">Aprender de verdade</p>
+    <h2>Pode acelerar. Não pode pular.</h2>
+    <p>Treinamento que roda sozinho numa aba não muda o dia seguinte. Na EADCorp, o conteúdo chega inteiro, no ritmo de quem aprende.</p>
+    <ul class="check">
+      <li>Aula em vídeo com trava: dá para assistir em 1,25x, 1,5x ou 2x, mas não dá para avançar</li>
+      <li>Perguntas ao longo do vídeo para manter a atenção</li>
+      <li>Apostila e mapa mental em cada aula</li>
+      <li>Prova final com nota mínima para aprovação</li>
+      <li>Dúvidas e atendimento dentro da plataforma</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="img/catalogo-nr.jpg" alt="Cursos técnicos e de segurança do trabalho publicados, com a trava para avançar ligada" loading="lazy" width="754" height="252"></div>
+</div></section>
+
+<section class="band" id="nr"><div class="wrap split">
+  <div>
+    <p class="eyebrow">Normas regulamentadoras</p>
+    <h2>Certificado de NR que o RH consegue mostrar.</h2>
+    <p><b>No plano Flex NR, a plataforma vem sem implantação e sem mensalidade.</b> A sua empresa paga só os treinamentos que usar, e a academia com a sua marca vem junto. Os cursos seguem a NR-1 e o seu Anexo II, que tratam do ensino a distância.</p>
+    <ul class="check">
+      <li>Emitido só com 100% do conteúdo visto e a nota mínima atingida</li>
+      <li>Norma e item da NR, carga horária e conteúdo programático no verso</li>
+      <li>Responsável técnico e profissional habilitado identificados</li>
+      <li>Validade conforme a norma, com aviso de reciclagem ao aluno e ao RH</li>
+      <li>Verificação do certificado por código</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="img/certificado-nr.jpg" alt="Regras do certificado de NR: 100% do conteúdo visto, nota mínima 70, NR-35, item 35.3 e conteúdo programático" loading="lazy" width="754" height="251"></div>
+</div></section>
+
+<section class="band" id="rh" style="padding-top:0"><div class="wrap split rev">
+  <div>
+    <p class="eyebrow">Para o RH</p>
+    <h2>Tudo o que o RH precisa ver, em um só lugar.</h2>
+    <ul class="check">
+      <li>Matrícula em lote por planilha, só com nome e e-mail</li>
+      <li>Acompanhamento por curso, por aluno e por departamento</li>
+      <li>Horas de treinamento, certificados a vencer e alunos que nunca entraram</li>
+      <li>Exportação para Excel e envio automático de relatórios</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="img/relatorios.jpg" alt="Tela de relatórios da EADCorp" loading="lazy" width="1054" height="663"></div>
+</div></section>
+
+<section class="band dark"><div class="wrap split">
+  <div>
+    <p class="eyebrow">Engajamento</p>
+    <h2>Pontos e medalhas mantêm a turma junta.</h2>
+    <p>Pontos por aula, por curso concluído, por nota boa e por dias seguidos estudando. Medalhas e ranking por academia, com regras ajustadas para cada empresa. Os pontos não valem dinheiro nem desconto: o prêmio é o reconhecimento.</p>
+  </div>
+  <div class="shot"><img src="img/gamificacao.jpg" alt="Tela de configuração da gamificação" loading="lazy" width="1054" height="663"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Conteúdo pronto</p>
+  <h2>Uma biblioteca para liberar à sua equipe.</h2>
+  <p>Você escolhe quais cursos aparecem na academia da sua empresa.</p>
+  <div class="chips">
+    <span>Normas regulamentadoras: NR 6, 7, 10, 11, 12, 13, 18, 20, 23, 26, 31, 33, 34 e outras</span>
+    <span>Segurança do trabalho</span><span>Técnicos e operacionais</span><span>Liderança</span><span>Comportamentais</span><span>Qualidade e produtividade</span><span>Finanças</span>
+  </div>
+  <div class="grid3">
+    <div class="box"><h3>Faltou um conteúdo?</h3><p>A nossa equipe produz ou atualiza cursos com design instrucional: videoaulas, apostilas, ebooks, animações e manuais.</p></div>
+    <div class="box"><h3>Trilhas sob medida</h3><p>Fazemos a curadoria das trilhas de aprendizagem que fazem sentido para a sua operação.</p></div>
+    <div class="box"><h3>Do campo ao escritório</h3><p>Cursos técnicos, de NR, de liderança e de comportamento convivem na mesma academia.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="lgpd" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">LGPD</p>
+  <h2>Os dados dos seus colaboradores continuam seus.</h2>
+  <p>A sua empresa é a controladora dos dados; a EADCorp trata os dados em nome dela.</p>
+  <div class="grid3">
+    <div class="box"><h3>Sem venda de dados</h3><p>Sem publicidade e sem cookies de terceiros.</p></div>
+    <div class="box"><h3>Acesso protegido</h3><p>HTTPS, senha forte e verificação em duas etapas.</p></div>
+    <div class="box"><h3>Backups diários</h3><p>Cópias de segurança guardadas por 14 dias. Hospedagem na Contabo, conforme o art. 33 da LGPD.</p></div>
+    <div class="box"><h3>Dados separados</h3><p>Cada academia vê só os próprios alunos.</p></div>
+    <div class="box"><h3>Sem CPF no relatório</h3><p>A empresa recebe nome, e-mail, andamento e certificados.</p></div>
+    <div class="box"><h3>Direitos do titular</h3><p>Acesso, correção e exclusão pela encarregada de dados.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="clientes"><div class="wrap">
+  <p class="eyebrow">Quem já usa</p>
+  <h2>Academias que já estão no ar.</h2>
+  <p>Cada empresa entra no próprio endereço, com a própria marca.</p>
+  <div class="acads">
+    <figure><div class="shot"><img src="img/ac-zilor.jpg" alt="Tela de entrada da Academia Zilor" loading="lazy" width="1280" height="800"></div><figcaption><b>Zilor</b><span>zilor.eadcorp.com.br</span></figcaption></figure>
+    <figure><div class="shot"><img src="img/ac-usinabrancoperes.jpg" alt="Tela de entrada da Academia Usina Branco Peres" loading="lazy" width="1280" height="800"></div><figcaption><b>Usina Branco Peres</b><span>usinabrancoperes.eadcorp.com.br</span></figcaption></figure>
+    <figure><div class="shot"><img src="img/ac-santaadelia.jpg" alt="Tela de entrada da Academia Santa Adélia" loading="lazy" width="1280" height="800"></div><figcaption><b>Usina Santa Adélia</b><span>santaadelia.eadcorp.com.br</span></figcaption></figure>
+  </div>
+  <h3 style="margin-top:40px">E as academias de cursos do Grupo Gente Mais</h3>
+  <p>As escolas online do próprio grupo rodam na mesma plataforma, junto com a do IMAC.</p>
+  <div class="acads">
+    <figure><div class="shot"><img src="img/ac-nrcursosonline.jpg" alt="Tela de entrada da NR Cursos Online" loading="lazy" width="1280" height="800"></div><figcaption><b>NR Cursos Online</b><span>nrcursosonline.eadcorp.com.br</span></figcaption></figure>
+    <figure><div class="shot"><img src="img/ac-educana.jpg" alt="Tela de entrada da Educana" loading="lazy" width="1280" height="800"></div><figcaption><b>Educana</b><span>educana.eadcorp.com.br</span></figcaption></figure>
+    <figure><div class="shot"><img src="img/ac-muitoalemdecinderelas.jpg" alt="Tela de entrada da Academia Muito Além de Cinderelas" loading="lazy" width="1600" height="1000"></div><figcaption><b>Muito Além de Cinderelas (IMAC)</b><span>muitoalemdecinderelas.eadcorp.com.br</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <p class="eyebrow">Como começamos</p>
+  <h2>Da conversa à primeira turma em 7 dias.</h2>
+  <div class="steps">
+    <div><h3>Academia com a sua marca</h3><p>Criamos o endereço e aplicamos logo e cores.</p></div>
+    <div><h3>Escolha dos cursos</h3><p>Liberamos os cursos que a sua empresa vai usar.</p></div>
+    <div><h3>Matrícula da equipe</h3><p>Importamos os colaboradores por planilha.</p></div>
+    <div><h3>Acompanhamento</h3><p>O RH acompanha andamento, certificados e reciclagens.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="contratar"><div class="wrap">
+  <p class="eyebrow">Como contratar</p>
+  <h2>Uma proposta do tamanho da sua equipe.</h2>
+  <p>Três planos, com implantação em 7 dias. A mensalidade acompanha o número de colaboradores ativos.</p>
+  <div class="plans">
+    <div class="plan hl"><h3>Flex NR</h3><p class="price">Sem implantação e sem mensalidade</p><p>Você paga só os treinamentos de NR que a equipe fizer, com consumo mínimo de R$ 890 por mês.</p><ul><li>De 50 a 5.000 colaboradores</li><li>20 GB para arquivos</li><li>Aulas ao vivo por Zoom ou Meet</li></ul></div>
+    <div class="plan"><h3>Flex Completo</h3><p class="price">A partir de R$ 890 por mês</p><p>Implantação de R$ 4.997. Treinamentos de NR cobrados conforme o uso.</p><ul><li>De 50 a 5.000 colaboradores</li><li>Vídeos do YouTube ilimitados</li><li>20 GB para arquivos</li></ul></div>
+    <div class="plan"><h3>Enterprise</h3><p class="price">A partir de R$ 1.890 por mês</p><p>Implantação de R$ 4.997. Treinamentos de NR cobrados conforme o uso.</p><ul><li>De 50 a 10.000 colaboradores</li><li>300 GB para os vídeos da empresa, cerca de 300 horas</li><li>40 GB para arquivos</li></ul></div>
+  </div>
+  <p class="small" style="margin-top:16px">Em todos os planos: acessos simultâneos, cursos e provas ilimitados, hospedagem, certificado frente e verso e suporte de segunda a sexta, das 8h às 18h. Valores sem impostos. A proposta traz o valor exato para o tamanho da sua equipe.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Perguntas frequentes</p>
+  <h2>Antes de conversar.</h2>
+  <div class="faq">
+    <details><summary>Podemos colocar os nossos próprios cursos?</summary><p>Sim. A academia pode ter cursos da biblioteca da EADCorp e cursos da sua empresa. Se o conteúdo ainda não existe, a nossa equipe de design instrucional produz.</p></details>
+    <details><summary>O certificado de NR vale para fiscalização e auditoria?</summary><p>O certificado traz norma e item da NR, carga horária, conteúdo programático, responsável técnico e profissional habilitado, e pode ser verificado por código. Ele só é emitido com 100% do conteúdo visto e a nota mínima atingida.</p></details>
+    <details><summary>Quanto tempo leva para a academia ficar pronta?</summary><p>Sete dias. Nesse prazo criamos a academia com a sua marca, liberamos os cursos escolhidos e importamos a equipe.</p></details>
+    <details><summary>A plataforma é mesmo gratuita para quem usa os cursos de NR?</summary><p>No plano Flex NR, sim: não há implantação nem mensalidade. A sua empresa paga os treinamentos de NR que a equipe fizer, com consumo mínimo de R$ 890 por mês.</p></details>
+    <details><summary>E se a gente quiser encerrar o contrato?</summary><p>Depois do prazo mínimo, basta avisar com 30 dias de antecedência, sem multa. Por até 6 meses depois do encerramento, a sua empresa pode pedir a exportação dos alunos, do histórico de cursos e dos certificados. Os certificados emitidos continuam válidos pelo prazo indicado neles.</p></details>
+    <details><summary>Existe prazo mínimo de contrato?</summary><p>Sim, o prazo mínimo é combinado na proposta. Depois dele, o contrato segue sem prazo fixo, e os valores são reajustados uma vez por ano pelo IGP-M.</p></details>
+    <details><summary>A plataforma conversa com os nossos sistemas?</summary><p>Sim. A integração por API automatiza matrículas e unifica acessos com os sistemas da sua empresa.</p></details>
+    <details><summary>Como os colaboradores são cadastrados?</summary><p>Por planilha, só com nome e e-mail. A nossa equipe faz a importação.</p></details>
+    <details><summary>Quem é dono dos dados dos colaboradores?</summary><p>A sua empresa. Ela é a controladora dos dados, e a EADCorp trata os dados em nome dela, conforme a LGPD.</p></details>
+  </div>
+</div></section>
+
+<section class="band final dark" id="contato"><div class="wrap">
+  <h2>Quer ver a EADCorp por dentro?</h2>
+  <p>Conte um pouco sobre a sua empresa. A conversa continua no WhatsApp, e a gente mostra a academia funcionando com cursos de verdade.</p>
+  <form class="lead" id="lead">
+    <label>Seu nome<input id="f-nome" name="nome" autocomplete="name" required></label>
+    <label>Empresa<input id="f-empresa" name="empresa" autocomplete="organization" required></label>
+    <label>Seu cargo<input id="f-cargo" name="cargo" autocomplete="organization-title"></label>
+    <label>Número de colaboradores<select id="f-tam" name="tamanho" required><option value="">Escolha</option><option>Até 200</option><option>De 201 a 600</option><option>De 601 a 1.000</option><option>De 1.001 a 5.000</option><option>Mais de 5.000</option></select></label>
+    <label class="full">O que mais interessa<select id="f-foco" name="foco"><option>Treinamentos de NR</option><option>Treinamento e desenvolvimento (RH)</option><option>Integração de novos colaboradores</option><option>Produção de cursos próprios</option></select></label>
+    <div class="full ctas" style="justify-content:center;margin-top:8px"><button class="btn main" type="submit">Agendar demonstração pelo WhatsApp</button></div>
+  </form>
+  <p style="margin-top:20px">Ou fale direto, de segunda a sexta, das 8h às 18h:<br>Telefone e WhatsApp <a href="https://wa.me/551432279558?text=Ol%C3%A1!%20Quero%20ver%20a%20EADCorp%20por%20dentro.">(14) 3227-9558</a></p>
+</div></section>
+
+<footer class="band" id="rodape"><div class="wrap">
+  <div class="fcols">
+    <div class="fbrand">
+      <img src="img/logo-eadcorp-horizontal.png" alt="EADCorp, universidade corporativa" width="900" height="233">
+      <p>Gente que aprende. Gente que transforma.</p>
+      <div class="social">
+        <a href="https://www.instagram.com/gente_mais/" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="dot"/></svg></a>
+        <a href="https://www.facebook.com/gentemais" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        <a href="https://www.linkedin.com/company/gentemais" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+        <a href="https://www.youtube.com/channel/UCOu1qwQ3cdmwkxXdXhBU3Yg" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z" class="dot"/></svg></a>
+      </div>
+      <a class="group" href="https://www.gentemais.com.br/"><span>Uma empresa do</span><img src="img/logo-gentemais-branco.png" alt="Grupo Gente Mais" width="1135" height="240"></a>
+    </div>
+    <div><h4>A plataforma</h4><ul>
+      <li><a href="#aprender">Como funciona</a></li>
+      <li><a href="#nr">Normas regulamentadoras</a></li>
+      <li><a href="#rh">Para o RH</a></li>
+      <li><a href="#clientes">Quem já usa</a></li>
+      <li><a href="#lgpd">Dados e LGPD</a></li>
+      <li><a href="#contratar">Planos</a></li>
+      <li><a href="https://eadcorp.com.br/entrar">Entrar na plataforma</a></li>
+    </ul></div>
+    <div><h4>Grupo Gente Mais</h4><ul>
+      <li><a href="https://www.gentemais.com.br/a-gente-mais">A Gente Mais</a></li>
+      <li><a href="https://www.gentemais.com.br/solucoes/seguranca-do-trabalho-e-nrs">Segurança do Trabalho e NRs</a></li>
+      <li><a href="https://www.gentemais.com.br/solucoes/treinamentos-in-company">Treinamentos In Company</a></li>
+      <li><a href="https://www.gentemais.com.br/solucoes/desenvolvimento-de-liderancas">Desenvolvimento de Lideranças</a></li>
+      <li><a href="https://www.gentemais.com.br/gente-mais-digital">Gente Mais Digital</a></li>
+    </ul></div>
+    <div class="fcontact"><h4>Contato</h4>
+      <p>Avenida Aureliano Cardia, 7-16<br>Vila Cardia, Bauru/SP<br>CEP 17013-411</p>
+      <hr>
+      <p>Telefone e WhatsApp: <a href="https://wa.me/551432279558?text=Ol%C3%A1!%20Quero%20ver%20a%20EADCorp%20por%20dentro."><b>(14) 3227-9558</b></a></p>
+      <p>E-mail: contato@gentemais.com.br</p>
+      <p class="hours">Segunda a sexta, das 8h às 18h</p>
+    </div>
+  </div>
+  <div class="fbottom">
+    <span>© 2026 EADCorp · Gente Mais Consultoria e Treinamento LTDA · CNPJ 10.905.780/0001-72</span>
+    <span class="flinks"><a href="https://eadcorp.com.br/privacidade">Política de privacidade</a><a class="top" href="#">Voltar ao topo ↑</a></span>
+  </div>
+</div></footer>
+<script>
+{
+  const f=document.getElementById('lead');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const g=id=>document.getElementById(id).value.trim();
+    const msg=`Olá! Quero agendar uma demonstração da EADCorp.\nNome: ${g('f-nome')}\nEmpresa: ${g('f-empresa')}`+(g('f-cargo')?`\nCargo: ${g('f-cargo')}`:'')+`\nColaboradores: ${g('f-tam')}\nInteresse: ${g('f-foco')}`;
+    const a=document.createElement('a');
+    a.href='https://wa.me/551432279558?text='+encodeURIComponent(msg);
+    a.target='_blank';a.rel='noopener';
+    document.body.appendChild(a);a.click();a.remove();
+  });
+}
+</script>
+</body>
+</html>

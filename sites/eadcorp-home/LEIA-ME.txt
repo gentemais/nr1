@@ -1,0 +1,33 @@
+NOVA HOME DA EADCORP (eadcorp.com.br)
+=====================================
+
+O que tem neste pacote
+- home-eadcorp/index.html : a página inteira (HTML, CSS e o script do formulário, num arquivo só)
+- home-eadcorp/img/        : as 14 imagens usadas pela página
+
+Como colocar no ar
+1. A página precisa abrir em https://eadcorp.com.br/ (a raiz do site).
+   Hoje a raiz mostra a tela "Aprender. Conectar. Transformar." com Entrar.
+2. Copie index.html e a pasta img/ para o lugar de onde o site serve a raiz.
+   As imagens são chamadas por caminho relativo (img/arquivo.jpg).
+   Se /img/ já for usado pela plataforma, renomeie a pasta (por exemplo, /home-img/)
+   e troque "img/" por "home-img/" no index.html.
+3. Mantenha estes endereços funcionando, porque a página aponta para eles:
+   - https://eadcorp.com.br/entrar        (botão "Entrar" do menu e link do rodapé)
+   - https://eadcorp.com.br/privacidade   (link "Política de privacidade" do rodapé)
+4. Quem hoje entra direto pela home para fazer login continua chegando pelo
+   botão "Entrar" do menu. As academias dos clientes (*.eadcorp.com.br) não mudam.
+
+O que a página carrega de fora
+- Fonte Montserrat, do Google Fonts (fonts.googleapis.com e fonts.gstatic.com).
+- O formulário "Agendar demonstração" não envia nada para o servidor: ele abre o
+  WhatsApp (14) 3227-9558 com a mensagem preenchida.
+
+Depois de publicar, vale conferir
+- A página no celular.
+- O formulário abrindo o WhatsApp.
+- A prévia do link ao compartilhar (usa img/aluno-inicio.jpg).
+- Se quiser medir visitas, incluir o código do Google Analytics ou do Meta Pixel
+  antes do </head>. A página não tem nenhum rastreamento hoje, e a política de
+  privacidade diz que não há cookies de estatística de terceiros: se incluir,
+  atualize a política antes.

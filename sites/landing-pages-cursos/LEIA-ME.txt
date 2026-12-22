@@ -1,0 +1,33 @@
+LANDING PAGES DAS PLATAFORMAS DE CURSOS
+=======================================
+
+Quatro páginas de vendas, uma por pasta. Cada pasta tem um index.html
+(a página inteira) e, quando há, a pasta img/ com os logos.
+
+  nrcursosonline/                 -> https://www.nrcursosonline.com.br/
+  educana/                        -> https://www.educana.com.br/
+  gentemaisdigital/               -> https://www.gentemaisdigital.com.br/
+  academiamuitoalemdecinderelas/  -> https://www.academiamuitoalemdecinderelas.com/
+
+Como colocar no ar
+1. Hoje esses domínios abrem os sites antigos, na eadSimples. Para a página nova
+   aparecer, o domínio precisa apontar para um servidor que sirva a pasta
+   correspondente (a mesma hospedagem da EADCorp serve, ou qualquer hospedagem
+   de site estático, como Cloudflare Pages ou Netlify).
+2. Cada pasta vai na raiz do seu domínio. As imagens usam caminho relativo (img/...).
+3. Antes de mudar o domínio, confirme com a equipe o que acontece com os alunos
+   que ainda acessam os cursos pelo site antigo (login e área do aluno da eadSimples).
+
+Antes de patrocinar (anúncios)
+- Cole o código do Meta Pixel e do Google Ads/Analytics no lugar marcado no
+  <head> de cada página ("PIXEL: cole aqui ..."). Se fizer isso, atualize a
+  política de privacidade, que hoje diz que não há cookies de terceiros.
+- Os botões de compra ainda abrem o WhatsApp com o nome do curso. Quando os
+  cursos estiverem publicados na EADCorp, troque pelo link de cada produto:
+  * NR Cursos Online: no script do final, preencha LINKS["Tipo|NR|Nome"] = "url".
+  * Demais páginas: no script do final, em OFFERS, acrescente "link": "url" em cada curso.
+- Links de "Área do aluno" apontam para o subdomínio de cada academia na EADCorp
+  (Gente Mais Digital aponta para eadcorp.com.br/entrar).
+
+O que a página carrega de fora
+- Fontes do Google Fonts. Nada mais.
