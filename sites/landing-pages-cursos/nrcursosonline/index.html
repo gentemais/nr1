@@ -37,6 +37,10 @@ p{margin:0 0 1em}a{color:inherit}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
 .top img{height:36px;width:auto}
 .top a.wa{color:#0F1F12;font-weight:600;text-decoration:none;font-size:15px}
+.top .acts{display:flex;align-items:center;gap:16px}
+.top a.login{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:2px solid #111;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px;color:#111}
+.top a.login svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.top a.login:hover{background:#f2f2f2}
 .hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(-45deg,var(--lime) 0 22px,#0F1F12 22px 44px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
@@ -124,7 +128,7 @@ footer a{color:#d7e7d2}
 
 <div class="top"><div class="wrap">
   <img src="img/nr-logo.png" alt="NR Cursos Online" width="341" height="77">
-  <a class="wa" href="https://wa.me/5514996658272?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20os%20cursos%20de%20NR.">Dúvidas? WhatsApp (14) 99665-8272</a>
+  <div class="acts"><a class="wa" href="https://wa.me/5514996658272?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20os%20cursos%20de%20NR.">Dúvidas? WhatsApp (14) 99665-8272</a><a class="login" href="https://nrcursosonline.eadcorp.com.br/entrar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Entrar</a></div>
 </div></div>
 
 <header class="band hero"><div class="wrap">

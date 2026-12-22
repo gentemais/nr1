@@ -36,6 +36,10 @@ p{margin:0 0 1em}a{color:inherit}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
 .top img{height:44px;width:auto}
 .top a.wa{font-weight:600;text-decoration:none;font-size:15px}
+.top .acts{display:flex;align-items:center;gap:16px}
+.top a.login{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:2px solid #111;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px;color:#111}
+.top a.login svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.top a.login:hover{background:#f2f2f2}
 .wm{font:800 21px/1 Poppins,sans-serif;color:#111}.wm i{color:#FF5A4D;font-style:normal}
 .wtag{margin-left:10px;background:#7D5CFF;color:#fff;font:700 12px Inter,sans-serif;padding:3px 8px;border-radius:4px;vertical-align:middle}
 .hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
@@ -107,7 +111,7 @@ footer a{color:#e6e6e6}
 .sticky span{font-size:14.5px;line-height:1.25}.sticky b{color:var(--acc);font-size:20px}
 .sticky .btn{min-height:48px;margin-left:auto;font-size:16px;padding:0 18px}
 @media(max-width:900px){.hero .wrap,.biz{grid-template-columns:minmax(0,1fr)}.why,.grid3{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.sticky{display:flex}}
-@media(max-width:560px){.list,.steps{grid-template-columns:minmax(0,1fr)}.guar{flex-direction:column;text-align:center}.top a.wa{display:none}.wtag{display:none}}
+@media(max-width:560px){.list,.steps{grid-template-columns:minmax(0,1fr)}.guar{flex-direction:column;text-align:center}.top a.wa{display:none}.wtag{display:none}.wm{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -115,7 +119,7 @@ footer a{color:#e6e6e6}
 
 <div class="top"><div class="wrap">
   <span><span class="wm">Muito Além de Cinderelas<i>.</i></span><span class="wtag">Academia · IMAC</span></span>
-  <a class="wa" href="https://wa.me/5514996658272?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Academia%20Muito%20Al%C3%A9m%20de%20Cinderelas.%20Tenho%20uma%20d%C3%BAvida.">Dúvidas? WhatsApp (14) 99665-8272</a>
+  <div class="acts"><a class="wa" href="https://wa.me/5514996658272?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Academia%20Muito%20Al%C3%A9m%20de%20Cinderelas.%20Tenho%20uma%20d%C3%BAvida.">Dúvidas? WhatsApp (14) 99665-8272</a><a class="login" href="https://muitoalemdecinderelas.eadcorp.com.br/entrar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Entrar</a></div>
 </div></div>
 
 <header class="band hero"><div class="wrap">
@@ -203,9 +207,9 @@ footer a{color:#e6e6e6}
   function draw(){
     list.innerHTML = OFFERS.filter(o => cur === "Todos" || o.cat === cur).map(o => {
       const href = o.link || `https://wa.me/${WA}?text=${encodeURIComponent(`${WATXT} Quero: ${o.cat} · ${o.name}${o.price ? " (R$ " + brl(o.price) + ")" : ""}.`)}`;
-      const meta = [o.hours ? o.hours + " horas" : "", "certificado"].filter(Boolean).join(" · ");
-      const price = o.price ? `<div class="p">R$ ${brl(o.price)}</div><div class="i">${o.inst ? "ou " + esc(o.inst.replace("R$", "R$ ")) : "à vista"}</div>` : `<div class="p" style="font-size:20px">Consulte o valor</div>`;
-      return `<div class="item"><span class="k">${esc(o.cat)}</span><h3>${esc(o.name)}</h3><span class="m">${esc(o.desc || meta)}</span>${price}<a class="btn main" href="${href}">${o.price ? "Comprar" : "Quero participar"}</a></div>`;
+      const meta = o.meta || [o.hours ? o.hours + " horas" : "", "certificado"].filter(Boolean).join(" · ");
+      const price = o.price ? `<div class="p">R$ ${brl(o.price)}</div><div class="i">${o.inst ? "ou " + esc(o.inst.replace("R$", "R$ ")) : (o.note || "à vista")}</div>` : (o.price === 0 ? `<div class="p">Grátis</div><div class="i">${esc(o.note || "acesso gratuito")}</div>` : `<div class="p" style="font-size:20px">Consulte o valor</div>`);
+      return `<div class="item"><span class="k">${esc(o.cat)}</span><h3>${esc(o.name)}</h3><span class="m">${esc(o.desc || meta)}</span>${price}<a class="btn main" href="${href}">${o.cta || (o.price ? "Comprar" : (o.price === 0 ? "Quero acessar" : "Quero participar"))}</a></div>`;
     }).join("");
   }
   chips.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; cur = b.dataset.c; chips.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); draw(); });

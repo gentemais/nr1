@@ -10,7 +10,7 @@ Cole este arquivo inteiro no Codex, junto com a pasta descompactada.
 | `educana/` | https://www.educana.com.br | Domínio ainda aponta para o site antigo (eadSimples). |
 | `gentemaisdigital/` | https://www.gentemaisdigital.com.br | Domínio ainda aponta para o site antigo (eadSimples). |
 | `academiamuitoalemdecinderelas/` | https://www.academiamuitoalemdecinderelas.com | Domínio ainda aponta para o site antigo (eadSimples). |
-| `congerhi/` | Página de vendas do CONGERHI Digital (edições gravadas + passaporte 2027) | Endereço a definir com a Tati. Não substitui o site do evento (www.congerhi.com.br). |
+| `congerhi/` | https://congerhidigital.eadcorp.com.br (página inicial da academia CONGERHI Digital) | Academia a ser criada na EADCorp. Não mexer em www.congerhi.com.br, que é o site do evento. |
 
 Cada pasta é um site estático: um `index.html` e, quando há, a pasta `img/`.
 As imagens usam caminho relativo (`img/...`). Nada precisa ser compilado.
@@ -46,12 +46,14 @@ Para cada domínio:
 4. Depois que o DNS propagar, gere o certificado HTTPS (por exemplo com certbot) e confira a página no ar.
 5. Confira no celular que a barra de compra fixa aparece e que os botões abrem.
 
-## Etapa 3: CONGERHI Digital
-- A academia do CONGERHI na EADCorp deve ser criada pela Tati no painel da plataforma
-  (sugestão de endereço: congerhi.eadcorp.com.br). Logos em `congerhi/img/` (logo.png escuro, logo-branco.png).
-- A página `congerhi/` NÃO deve substituir www.congerhi.com.br, que é o site do evento.
-  Pergunte à Tati o endereço (por exemplo digital.congerhi.com.br) antes de publicar.
-- Os links "Área do aluno" apontam para https://congerhi.eadcorp.com.br/entrar; confirme que esse endereço existe.
+## Etapa 3: CONGERHI Digital (congerhidigital.eadcorp.com.br)
+- A Tati cria a academia CONGERHI Digital no painel da EADCorp, com o endereço congerhidigital.eadcorp.com.br.
+  Logos em `congerhi/img/` (logo.png escuro, logo-branco.png).
+- Na VPS, a página `congerhi/` deve aparecer SOMENTE na raiz (`/`) de congerhidigital.eadcorp.com.br.
+  As demais rotas da academia (/entrar, /privacidade, cursos, área do aluno) continuam com a plataforma.
+- As outras academias (*.eadcorp.com.br) não podem ser afetadas.
+- Confira depois: a página abre em https://congerhidigital.eadcorp.com.br e o botão "Entrar" leva ao login da academia.
+- Não mexer em www.congerhi.com.br (site do evento).
 
 ## Antes de patrocinar (anúncios)
 - Pixel: cada `index.html` tem o comentário `<!-- PIXEL: cole aqui ... -->` no `<head>`.
