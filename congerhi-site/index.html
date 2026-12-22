@@ -192,6 +192,34 @@ header.nav .btn{padding:12px 22px;font-size:.78rem;white-space:nowrap}
 .pilar ul{list-style:none;border-top:1px solid #edf1f6;padding-top:12px;margin-top:auto}
 .pilar li{font-size:.82rem;padding:4px 0;color:#1f2b3c}
 .pilar li::before{content:"→ ";color:var(--petroleo);font-weight:700}
+/* Conteudistas das Trilhas Digitais */
+.cont-head{margin-top:70px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.cont-head h3{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15;color:var(--noite);max-width:620px}
+.cont-head h3 em{font-style:normal;color:var(--petroleo);background:linear-gradient(transparent 62%,var(--lima) 62%)}
+.cont-head p{max-width:420px;color:#4a5668;font-size:.95rem}
+.cont-filtros{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 22px}
+.cont-filtros button{border:1px solid #cfd9e4;background:#fff;color:var(--noite);border-radius:99px;padding:8px 16px;font:600 .82rem Montserrat,sans-serif;cursor:pointer}
+.cont-filtros button.on,.cont-filtros button:hover{background:var(--noite);color:var(--lima);border-color:var(--noite)}
+.cont-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cont{border-radius:20px;overflow:hidden;background:var(--noite);color:#fff;display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(7,25,35,.12);transition:transform .35s}
+.cont:hover{transform:translateY(-6px)}
+.cont-foto{position:relative;aspect-ratio:4/5;background:#0b2433 center/cover no-repeat}
+.cont-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,25,35,.95))}
+.cont-pilar{position:absolute;top:12px;left:12px;z-index:1;background:var(--lima);color:var(--noite);font-size:.7rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:99px}
+.cont-nome{position:absolute;left:16px;right:16px;bottom:12px;z-index:1}
+.cont-nome b{display:block;font-size:1.2rem;line-height:1.15}
+.cont-nome span{display:block;font-size:.8rem;line-height:1.35;opacity:.85;margin-top:3px}
+.cont-body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cont-body small{color:var(--lima);font-weight:700;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+.cont-body p{font-size:.92rem;font-weight:600;line-height:1.35}
+.cont-body a{margin-top:auto;color:#cfe3ef;font-size:.8rem;text-decoration:none}
+.cont-body a:hover{color:var(--lima)}
+.cont-vazio{grid-column:1/-1;border:2px dashed #cfd9e4;border-radius:20px;padding:40px 24px;text-align:center;color:#4a5668}
+.cont-vazio b{display:block;color:var(--noite);font-size:1.25rem;margin-bottom:6px}
+.cont-mais{margin-top:18px;font-size:.9rem;color:#4a5668}
+@media(max-width:1080px){.cont-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.cont-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.cont-grid{grid-template-columns:1fr}.cont-foto{aspect-ratio:1/1;background-position:center 20%}}
 @media(max-width:1080px){.pilares{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.pilares{grid-template-columns:1fr}}
 
@@ -969,6 +997,14 @@ header.nav .logo img{height:34px}
       <div class="pilar reveal"><span class="n">05</span><h3>Performance</h3><span class="area">Resultado</span><p>A hora de entrar em cena: o preparo vira resultado, com feedback e indicadores.</p>
         <ul><li>Gestão de desempenho</li><li>Feedback e conversas difíceis</li><li>Metas e indicadores</li><li>Engajamento</li><li>Reconhecimento e remuneração</li></ul></div>
     </div>
+    <!-- Conteudistas das Trilhas Digitais: lista no CONFIG.conteudistas (fim da página) -->
+    <div class="cont-head reveal" id="conteudistas">
+      <h3>Quem já está nas <em>Trilhas Digitais</em> 2027</h3>
+      <p>Conteudistas confirmados, revelados um a um a partir de janeiro. Volte sempre: toda semana entra gente nova.</p>
+    </div>
+    <div class="cont-filtros" role="group" aria-label="Filtrar por pilar"></div>
+    <div class="cont-grid" aria-live="polite"></div>
+    <p class="cont-mais" hidden></p>
   </div>
 </section>
 
@@ -1436,6 +1472,39 @@ document.getElementById("leadForm").addEventListener("submit", async ev => {
   form.querySelectorAll("input,button").forEach(i => i.disabled = true);
   document.getElementById("leadOk").style.display = "block";
 });
+
+/* ===== Conteudistas das Trilhas Digitais =====
+   Fonte: planilha "CONGERHI 2027 - Programação de posts dos cards (Agenda João)".
+   Regra do plano: só entra quem tem termo assinado, card aprovado e vídeo curto recebido.
+   Cada um aparece sozinho na data "Entra no site" (horário de Brasília).
+   Para conferir todos antes da hora: abrir a página com ?todos=1 */
+const CONTEUDISTAS=[
+  {nome:"João Martins",cargo:"CEO",empresa:"Grupo Conexo",pilar:"01 Roteiro",trilha:"Liderança",tema:"Competência não garante crescimento",foto:"assets/trilha-joao-martins.jpg",ig:"eu.joaomartins",entra:"2027-01-04"},
+  {nome:"Isabel Queiroz",cargo:"Fundadora e Diretora",empresa:"Criativamente Treinamentos",pilar:"02 Ensaio",trilha:"Liderança",tema:"O líder por trás da máscara: o custo invisível de liderar sem inteligência emocional",foto:"assets/trilha-isabel-queiroz.jpg",ig:"isabeldsqueiroz",entra:"2027-01-05"},
+  {nome:"Aline Vargas",cargo:"Educadora Executiva",empresa:"Verbalize",pilar:"05 Performance",trilha:"Liderança",tema:"Motivação inspira! Desempenho entrega e Performance sustenta",foto:"assets/trilha-aline-vargas.jpg",ig:"alinevargas.palestras",entra:"2027-01-08"},
+  {nome:"Wirla Karla",cargo:"Presidente",empresa:"IME – Instituto Mulher Empreendedora",pilar:"02 Ensaio",trilha:"Liderança",tema:"Liderar Sem Máscaras: A Coragem de Ser Quem Você É",foto:"assets/trilha-wirla-karla.jpg",ig:"wirlak",entra:"2027-01-11"}
+];
+(function(){
+  const grid=document.querySelector(".cont-grid"); if(!grid) return;
+  const todos=/[?&]todos=1/.test(location.search);
+  const hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
+  const lista=CONTEUDISTAS.filter(c=>todos||c.entra<=hoje);
+  const esc=t=>String(t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+  const filt=document.querySelector(".cont-filtros");
+  function render(p){
+    const v=lista.filter(c=>!p||c.pilar===p);
+    grid.innerHTML=v.length?v.map(c=>`<article class="cont"><div class="cont-foto" style="background-image:url('${esc(c.foto)}')" role="img" aria-label="Foto de ${esc(c.nome)}"><span class="cont-pilar">Pilar ${esc(c.pilar)}</span><div class="cont-nome"><b>${esc(c.nome)}</b><span>${esc(c.cargo)} · ${esc(c.empresa)}</span></div></div><div class="cont-body"><small>Trilha ${esc(c.trilha)}</small><p>${esc(c.tema)}</p>${c.ig?`<a href="https://instagram.com/${esc(c.ig)}" target="_blank" rel="noopener">@${esc(c.ig)}</a>`:""}</div></article>`).join("")
+      :`<div class="cont-vazio"><b>Os primeiros nomes chegam em 4 de janeiro.</b>Os conteudistas confirmados são revelados aqui e no Instagram @congerhi, um a um.</div>`;
+  }
+  const pilares=[...new Set(lista.map(c=>c.pilar))].sort();
+  if(pilares.length>1){
+    filt.innerHTML=`<button type="button" class="on" data-p="">Todos</button>`+pilares.map(p=>`<button type="button" data-p="${esc(p)}">${esc(p.replace(/^\d+ /,""))}</button>`).join("");
+    filt.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; filt.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b)); render(b.dataset.p);});
+  } else filt.hidden=true;
+  render("");
+  const prox=CONTEUDISTAS.filter(c=>c.entra>hoje).length, mais=document.querySelector(".cont-mais");
+  if(!todos&&lista.length&&prox){mais.hidden=false;mais.textContent=`+ ${prox} ${prox>1?"nomes chegando":"nome chegando"} nos próximos dias.`;}
+})();
 </script>
 </body>
 </html>
