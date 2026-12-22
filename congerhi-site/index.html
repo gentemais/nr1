@@ -248,6 +248,14 @@ header.nav .btn{padding:12px 22px;font-size:.78rem;white-space:nowrap}
 .spk .act{font-size:.8rem;color:#a9c3e0;margin-top:4px}
 .notify{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:#fff;border:1px dashed #b9cde3;border-radius:18px;padding:24px 28px}
 .notify p{font-weight:600;color:var(--profundo)}
+.speakers.palco .spk.foto{background-size:cover;background-position:center top}
+.speakers.palco .spk.foto::before{content:"";background:linear-gradient(180deg,rgba(7,25,35,0) 45%,rgba(7,25,35,.92))}
+.speakers.palco .spk>*{position:relative;z-index:1}
+.speakers.palco .spk small{color:var(--lima)}
+.speakers.palco .spk.sem-foto::before{content:attr(data-ini);font-size:7rem;color:rgba(217,237,134,.16)}
+.speakers.palco .spk.mais{background:var(--lima);color:var(--noite)}
+.speakers.palco .spk.mais::before{content:"+";color:rgba(7,25,35,.08)}
+.speakers.palco .spk.mais small{color:var(--petroleo)}.speakers.palco .spk.mais .act{color:var(--petroleo)}
 @media(max-width:900px){.speakers{grid-template-columns:1fr 1fr}}
 
 /* ---------- quem já passou ---------- */
@@ -938,7 +946,7 @@ header.nav .logo img{height:34px}
     <div class="horario reveal">
       <span><b>19/03 (sex)</b> · 9h às 19h</span>
       <span><b>20/03 (sáb)</b> · 9h às 19h</span>
-      <span>Horários detalhados e nomes dos palestrantes serão divulgados em breve.</span>
+      <span>Os horários detalhados serão divulgados em breve. <a href="#palestrantes" style="color:inherit;font-weight:700">Veja os palestrantes já confirmados</a>.</span>
     </div>
   </div>
 </section>
@@ -1035,14 +1043,18 @@ header.nav .logo img{height:34px}
   <div class="wrap">
     <div class="reveal">
       <div class="eyebrow" style="color:var(--petroleo)">Palestrantes</div>
-      <h2 class="title">+100 experts já passaram por aqui. <em>Os de 2027 estão chegando.</em></h2>
-      <p class="lead">Estamos fechando o elenco dos quatro atos. Os nomes serão revelados um a um, e quem está na lista fica sabendo antes de todo mundo.</p>
+      <h2 class="title">Quem sobe ao palco <em>em 2027</em>.</h2>
+      <p class="lead">Os primeiros nomes confirmados do presencial em Bauru. E tem mais revelação chegando: quem está na lista fica sabendo antes.</p>
     </div>
-    <div class="speakers">
-      <div class="spk reveal"><small>Ato I · Cenário</small><b>Em breve</b><span class="act">Especialista em análise de cenário</span></div>
-      <div class="spk reveal"><small>Ato II · Papéis</small><b>Em breve</b><span class="act">Revelação em breve</span></div>
-      <div class="spk reveal"><small>Ato III · Máscaras</small><b>Em breve</b><span class="act">Revelação em breve</span></div>
-      <div class="spk reveal"><small>Ato IV · Essência</small><b>Em breve</b><span class="act">Revelação em breve</span></div>
+    <div class="speakers palco">
+      <div class="spk foto reveal" style="background-image:url(assets/palco-monja-coen.jpg)"><small>Palestrante</small><b>Monja Coen</b><span class="act">Monja zen budista, escritora e palestrante</span></div>
+      <div class="spk sem-foto reveal" data-ini="ES"><small>Palestrante</small><b>Eduardo Shinyashiki</b><span class="act">Palestrante e escritor, referência em desenvolvimento humano</span></div>
+      <div class="spk foto reveal" style="background-image:url(assets/palco-rafael-takei.jpg)"><small>Palestrante</small><b>Rafael Takei</b><span class="act">Palestrante confirmado</span></div>
+      <div class="spk foto reveal" style="background-image:url(assets/palco-patricia-capeluto.jpg)"><small>Palestrante</small><b>Patricia Capeluto</b><span class="act">Palestrante confirmada</span></div>
+      <div class="spk foto reveal" style="background-image:url(assets/palco-henrique-medeiros.jpg)"><small>Palestrante</small><b>Henrique Medeiros</b><span class="act">Diretor da Leve Gestão Hoteleira</span></div>
+      <div class="spk sem-foto reveal" data-ini="BU"><small>Palestrante</small><b>Bruno Uau</b><span class="act">Palestrante confirmado</span></div>
+      <div class="spk foto reveal" style="background-image:url(assets/palco-sub-tenente-soares.jpg)"><small>Palestrante</small><b>Sub Tenente Soares</b><span class="act">Negociador do BOPE</span></div>
+      <div class="spk mais reveal"><small>Em breve</small><b>Mais nomes</b><span class="act">Novas revelações nas próximas semanas</span></div>
     </div>
     <div class="alumni reveal">
       <span class="alumni-label">Já passaram pelo palco do CONGERHI</span>
@@ -1203,7 +1215,7 @@ header.nav .logo img{height:34px}
       <details><summary>O que é a trilha digital (Bastidores)?</summary><p>São conteúdos gravados em cinco pilares (Roteiro, Ensaio, Iluminação, Figurino e Performance), disponíveis a partir de janeiro de 2027 por 12 meses.</p></details>
       <details><summary>O que está incluso no passaporte?</summary><p>Tudo: os dois dias presenciais em Bauru (19 e 20/03, das 9h às 19h), os quatro atos do Palco, o networking, a cerimônia do Prêmio Ser Gente e a trilha digital com os cinco pilares, disponível por 12 meses.</p></details>
       <details><summary>Quanto custa o Passaporte Presencial?</summary><p>1º lote: R$ 397 até 30/12. 2º lote: R$ 497 até 30/01. 3º lote: R$ 597 até 28/02. 4º lote: R$ 697 a partir de 01/03. Quanto antes você garante, menos paga.</p></details>
-      <details><summary>Quem são os palestrantes?</summary><p>O elenco de 2027 está sendo confirmado e será revelado nas próximas semanas. Já está confirmada a Tati Souza, CEO da Gente Mais, como apresentadora e host. Em 2026, passaram pelo palco nomes como Eugenio Mussak e Pedro Cortella.</p></details>
+      <details><summary>Quem são os palestrantes?</summary><p>Já estão confirmados no palco Monja Coen, Eduardo Shinyashiki, Rafael Takei, Patricia Capeluto, Henrique Medeiros, Bruno Uau e Sub Tenente Soares, com a Tati Souza, CEO da Gente Mais, como apresentadora e host. Novos nomes serão revelados nas próximas semanas. Nas Trilhas Digitais, os conteudistas confirmados aparecem na seção dos pilares.</p></details>
       <details><summary>Tem condição para levar a equipe?</summary><p>Sim. Temos pacotes empresariais com valores especiais. Fale com a equipe pelo WhatsApp (14) 99665-8272.</p></details>
       <details><summary>Minha empresa quer patrocinar ou expor. Como faço?</summary><p>Temos cotas de patrocínio e espaços de exposição. A proposta comercial é sob consulta: clique em “Solicitar mídia kit” na seção de patrocínio.</p></details>
     </div>
