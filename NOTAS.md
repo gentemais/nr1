@@ -11,6 +11,7 @@
 - NR Cursos Online: https://claude.ai/artifact/SLFueDmZD5sLQoy3unBYaX
 - Educana: https://claude.ai/artifact/VcM5SJnbqFRaj5dSAVaZAr
 - Gente Mais Digital: https://claude.ai/artifact/AR1kZXRWrnVComJEsrXicc
+- CONGERHI Digital: (ver lista de artefatos)
 - Academia Muito Além de Cinderelas: https://claude.ai/artifact/ULu5EgCpP5SWsgFoZn43Uk
 
 ## Pendências
