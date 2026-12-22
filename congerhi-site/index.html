@@ -741,7 +741,7 @@ header.nav .logo img{height:34px}
     </div>
     <div class="speakers palco">
       <div class="spk foto reveal" style="background-image:url(assets/palco-monja-coen.jpg)"><small>Palestrante</small><b>Monja Coen</b><span class="act">Monja zen budista, escritora e palestrante</span></div>
-      <div class="spk foto reveal" style="background-image:url(assets/palco-eduardo-shinyashiki.jpg)"><small>Palestrante</small><b>Eduardo Shinyashiki</b><span class="act">Palestrante e escritor, referência em desenvolvimento humano</span></div>
+      <div class="spk foto reveal" style="background-image:url(assets/palco-eduardo-shinyashiki.jpg)"><small>Palestrante</small><b>Eduardo Shinyashiki</b><span class="act">Palestrante e escritor</span></div>
       <div class="spk foto reveal" style="background-image:url(assets/palco-rafael-takei.jpg)"><small>Palestrante</small><b>Rafael Takei</b><span class="act">Palestrante confirmado</span></div>
       <div class="spk foto reveal" style="background-image:url(assets/palco-patricia-capeluto.jpg)"><small>Palestrante</small><b>Patricia Capeluto</b><span class="act">Palestrante confirmada</span></div>
       <div class="spk foto reveal" style="background-image:url(assets/palco-henrique-medeiros.jpg)"><small>Palestrante</small><b>Henrique Medeiros</b><span class="act">Diretor da Leve Gestão Hoteleira</span></div>
@@ -1038,7 +1038,7 @@ header.nav .logo img{height:34px}
     <!-- Conteudistas das Trilhas Digitais: lista no CONFIG.conteudistas (fim da página) -->
     <div class="cont-head reveal" id="conteudistas">
       <h3>Quem já está nas <em>Trilhas Digitais</em> 2027</h3>
-      <p>Conteudistas confirmados, revelados um a um a partir de janeiro. Volte sempre: toda semana entra gente nova.</p>
+      <p>Conteudistas confirmados para as aulas online dos 5 pilares. Volte sempre: toda semana entra gente nova.</p>
     </div>
     <div class="cont-filtros" role="group" aria-label="Filtrar por pilar"></div>
     <div class="cont-grid" aria-live="polite"></div>
@@ -1486,26 +1486,36 @@ document.getElementById("leadForm").addEventListener("submit", async ev => {
 
 /* ===== Conteudistas das Trilhas Digitais =====
    Fonte: planilha "CONGERHI 2027 - Programação de posts dos cards (Agenda João)".
-   Regra do plano: só entra quem tem termo assinado, card aprovado e vídeo curto recebido.
-   Cada um aparece sozinho na data "Entra no site" (horário de Brasília).
-   Para conferir todos antes da hora: abrir a página com ?todos=1 */
+   Regra: entra quem tem termo assinado e card pronto.
+   Campo opcional entra:"AAAA-MM-DD" faz o card aparecer só a partir dessa data (?todos=1 mostra todos). */
 const CONTEUDISTAS=[
-  {nome:"João Martins",cargo:"CEO",empresa:"Grupo Conexo",pilar:"01 Roteiro",trilha:"Liderança",tema:"Competência não garante crescimento",foto:"assets/trilha-joao-martins.jpg",ig:"eu.joaomartins",entra:"2027-01-04"},
-  {nome:"Isabel Queiroz",cargo:"Fundadora e Diretora",empresa:"Criativamente Treinamentos",pilar:"02 Ensaio",trilha:"Liderança",tema:"O líder por trás da máscara: o custo invisível de liderar sem inteligência emocional",foto:"assets/trilha-isabel-queiroz.jpg",ig:"isabeldsqueiroz",entra:"2027-01-05"},
-  {nome:"Aline Vargas",cargo:"Educadora Executiva",empresa:"Verbalize",pilar:"05 Performance",trilha:"Liderança",tema:"Motivação inspira! Desempenho entrega e Performance sustenta",foto:"assets/trilha-aline-vargas.jpg",ig:"alinevargas.palestras",entra:"2027-01-08"},
-  {nome:"Wirla Karla",cargo:"Presidente",empresa:"IME – Instituto Mulher Empreendedora",pilar:"02 Ensaio",trilha:"Liderança",tema:"Liderar Sem Máscaras: A Coragem de Ser Quem Você É",foto:"assets/trilha-wirla-karla.jpg",ig:"wirlak",entra:"2027-01-11"}
+  {"nome": "João Martins", "cargo": "CEO", "empresa": "Grupo Conexo", "pilar": "01 Roteiro", "trilha": "Liderança", "tema": "Competência não garante crescimento", "foto": "assets/trilha-joao-martins.jpg", "ig": "eu.joaomartins"},
+  {"nome": "Isabel Queiroz", "cargo": "Fundadora e Diretora", "empresa": "Criativamente Treinamentos", "pilar": "02 Ensaio", "trilha": "Liderança", "tema": "O líder por trás da máscara: o custo invisível de liderar sem inteligência emocional", "foto": "assets/trilha-isabel-queiroz.jpg", "ig": "isabeldsqueiroz"},
+  {"nome": "Aline Vargas", "cargo": "Educadora Executiva", "empresa": "Verbalize", "pilar": "05 Performance", "trilha": "Liderança", "tema": "Motivação inspira! Desempenho entrega e Performance sustenta", "foto": "assets/trilha-aline-vargas.jpg", "ig": "alinevargas.palestras"},
+  {"nome": "Wirla Karla", "cargo": "Presidente", "empresa": "IME – Instituto Mulher Empreendedora", "pilar": "02 Ensaio", "trilha": "Liderança", "tema": "Liderar Sem Máscaras: A Coragem de Ser Quem Você É", "foto": "assets/trilha-wirla-karla.jpg", "ig": "wirlak"},
+  {"nome": "Mauro Wainstock", "cargo": "Sócio", "empresa": "HUB 40+", "pilar": "04 Figurino", "trilha": "Diversidade e Inclusão", "tema": "5 Gerações no mercado de trabalho: desafios e oportunidades", "foto": "assets/trilha-mauro-wainstock.jpg", "ig": "maurowainstock"},
+  {"nome": "Bruno Falcão", "cargo": "CRO", "empresa": "SOU Educação Corporativa", "pilar": "03 Iluminação", "trilha": "Educação Corporativa", "tema": "Do hype ao hábito: como a cultura de aprendizagem potencializa e sustenta o uso da IA nas organizações", "foto": "assets/trilha-bruno-falcao.jpg", "ig": "brunofalcaos"},
+  {"nome": "Milena Serro", "cargo": "Especialista em Comunicação e Conversas Difíceis", "empresa": "", "pilar": "05 Performance", "trilha": "Comunicação", "tema": "Conversas Difíceis: da Evitação à Ação", "foto": "assets/trilha-milena-serro.jpg", "ig": ""},
+  {"nome": "Tatiana Livramento", "cargo": "Professora e Conselheira Empresarial", "empresa": "Resiliens Consultoria", "pilar": "05 Performance", "trilha": "Liderança", "tema": "Felicidade não é mimo, é estratégia de negócio!", "foto": "assets/trilha-tatiana-livramento.jpg", "ig": "tatianalivramentoemgestao"},
+  {"nome": "Vanessa Custodio", "cargo": "Mentora de Profissionais de RH", "empresa": "Hub de Aprendizagem", "pilar": "01 Roteiro", "trilha": "Educação Corporativa", "tema": "Do laudo na gaveta ao processo vivo: o RH diante da NR-1 e da saúde mental", "foto": "assets/trilha-vanessa-custodio.jpg", "ig": "custodio.vanessa"},
+  {"nome": "Michele Mary", "cargo": "CEO", "empresa": "M&M Estratégias Trabalhistas", "pilar": "04 Figurino", "trilha": "Liderança", "tema": "O futuro do trabalho não é tecnológico. É relacional.", "foto": "assets/trilha-michele-mary.jpg", "ig": "amichelemary"},
+  {"nome": "Rodrigo Viana", "cargo": "Diretor de Pessoas & Cultura", "empresa": "Suno", "pilar": "01 Roteiro", "trilha": "Liderança", "tema": "RH de geração de valor", "foto": "assets/trilha-rodrigo-viana.jpg", "ig": "rodrigoviana360"},
+  {"nome": "Marcus Lemos", "cargo": "Analista Global de Marketing da Embraer", "empresa": "Ex-integrante da Esquadrilha da Fumaça", "pilar": "04 Figurino", "trilha": "Cultura", "tema": "A cultura que move equipes excepcionais: o jeito Esquadrilha da Fumaça", "foto": "assets/trilha-marcus-lemos.jpg", "ig": "lemosmarcus"},
+  {"nome": "Elaine Snoldo", "cargo": "Operações e Tecnologia Educacional", "empresa": "Núcleo Aprende", "pilar": "04 Figurino", "trilha": "Liderança", "tema": "O que ninguém vê quando a inovação acontece: liderança, pessoas e execução nos bastidores", "foto": "assets/trilha-elaine-snoldo.jpg", "ig": "elainesnoldo"},
+  {"nome": "Suzana Souza", "cargo": "Instrutora e Mentora", "empresa": "", "pilar": "02 Ensaio", "trilha": "Saúde e Bem-Estar", "tema": "Autocompaixão na prática: como transformar a relação consigo mesmo diante dos desafios", "foto": "assets/trilha-suzana-souza.jpg", "ig": "souzasuzana_"},
+  {"nome": "Gustavo Brito", "cargo": "Fundador e Chief Learning Officer", "empresa": "Muda", "pilar": "04 Figurino", "trilha": "Liderança", "tema": "Cultura como alavanca estratégica de negócios", "foto": "assets/trilha-gustavo-brito.jpg", "ig": "amuda.com.br"}
 ];
 (function(){
   const grid=document.querySelector(".cont-grid"); if(!grid) return;
   const todos=/[?&]todos=1/.test(location.search);
   const hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
-  const lista=CONTEUDISTAS.filter(c=>todos||c.entra<=hoje);
+  const lista=CONTEUDISTAS.filter(c=>todos||!c.entra||c.entra<=hoje);
   const esc=t=>String(t).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
   const filt=document.querySelector(".cont-filtros");
   function render(p){
     const v=lista.filter(c=>!p||c.pilar===p);
-    grid.innerHTML=v.length?v.map(c=>`<article class="cont"><div class="cont-foto" style="background-image:url('${esc(c.foto)}')" role="img" aria-label="Foto de ${esc(c.nome)}"><span class="cont-pilar">Pilar ${esc(c.pilar)}</span><div class="cont-nome"><b>${esc(c.nome)}</b><span>${esc(c.cargo)} · ${esc(c.empresa)}</span></div></div><div class="cont-body"><small>Trilha ${esc(c.trilha)}</small><p>${esc(c.tema)}</p>${c.ig?`<a href="https://instagram.com/${esc(c.ig)}" target="_blank" rel="noopener">@${esc(c.ig)}</a>`:""}</div></article>`).join("")
-      :`<div class="cont-vazio"><b>Os primeiros nomes chegam em 4 de janeiro.</b>Os conteudistas confirmados são revelados aqui e no Instagram @congerhi, um a um.</div>`;
+    grid.innerHTML=v.length?v.map(c=>`<article class="cont"><div class="cont-foto" style="background-image:url('${esc(c.foto)}')" role="img" aria-label="Foto de ${esc(c.nome)}"><span class="cont-pilar">Pilar ${esc(c.pilar)}</span><div class="cont-nome"><b>${esc(c.nome)}</b><span>${esc(c.cargo)}${c.empresa?" · "+esc(c.empresa):""}</span></div></div><div class="cont-body"><small>Trilha ${esc(c.trilha)}</small><p>${esc(c.tema)}</p>${c.ig?`<a href="https://instagram.com/${esc(c.ig)}" target="_blank" rel="noopener">@${esc(c.ig)}</a>`:""}</div></article>`).join("")
+      :`<div class="cont-vazio"><b>Novos nomes chegando.</b>Os conteudistas confirmados são revelados aqui e no Instagram @congerhi, um a um.</div>`;
   }
   const pilares=[...new Set(lista.map(c=>c.pilar))].sort();
   if(pilares.length>1){
@@ -1513,7 +1523,7 @@ const CONTEUDISTAS=[
     filt.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; filt.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b)); render(b.dataset.p);});
   } else filt.hidden=true;
   render("");
-  const prox=CONTEUDISTAS.filter(c=>c.entra>hoje).length, mais=document.querySelector(".cont-mais");
+  const prox=CONTEUDISTAS.filter(c=>c.entra&&c.entra>hoje).length, mais=document.querySelector(".cont-mais");
   if(!todos&&lista.length&&prox){mais.hidden=false;mais.textContent=`+ ${prox} ${prox>1?"nomes chegando":"nome chegando"} nos próximos dias.`;}
 })();
 </script>
