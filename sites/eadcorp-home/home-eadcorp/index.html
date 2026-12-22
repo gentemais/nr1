@@ -37,6 +37,13 @@ nav img{height:26px;width:auto}nav img.ead{height:40px}
 nav .sep{width:1px;height:28px;background:#2e5a55}
 nav .links{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 nav .links a{color:#cfe1df;text-decoration:none;font-size:15px}
+nav .links a.login{border:1.5px solid var(--lime);color:#fff;gap:8px;min-height:46px;padding:0 18px}
+nav .links a.login svg{width:18px;height:18px;fill:none;stroke:var(--lime);stroke-width:2;stroke-linecap:round}
+nav .links a.login:hover{background:#164240}
+.already{margin-top:18px;font-size:15.5px}
+.already a{color:var(--lime);font-weight:700}
+@media(max-width:560px){nav .wrap{gap:10px}nav .links{margin-left:0;width:100%}nav .links .btn{flex:1;padding:0 12px;font-size:15px;white-space:nowrap}nav .hm{display:none}nav .links .sm{display:inline}}
+nav .sm{display:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15.5px}
 .btn.main{background:var(--lime);color:var(--deep)}
 .btn.ghost{border:1.5px solid var(--soft);color:#eef5f4}
@@ -148,7 +155,7 @@ form.lead button{border:0;cursor:pointer;font-family:inherit}
 
 <nav><div class="wrap">
   <img class="ead" src="img/logo-eadcorp-horizontal.png" alt="EADCorp, universidade corporativa" width="900" height="233"><span class="sep"></span><img class="lg" src="img/logo-gentemais-branco.png" alt="Gente Mais Consultoria e Treinamento">
-  <div class="links"><a class="hide" href="#aprender">Como funciona</a><a class="hide" href="#rh">Para o RH</a><a class="hide" href="#contratar">Como contratar</a><a href="https://eadcorp.com.br/entrar">Entrar</a><a class="btn main" href="#contato">Agendar demonstração</a></div>
+  <div class="links"><a class="hide" href="#aprender">Como funciona</a><a class="hide" href="#rh">Para o RH</a><a class="hide" href="#contratar">Como contratar</a><a class="btn login" href="https://eadcorp.com.br/entrar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Entrar</a><a class="btn main" href="#contato"><span class="hm">Agendar demonstração</span><span class="sm">Demonstração</span></a></div>
 </div></nav>
 
 <header class="band dark hero"><div class="wrap">
@@ -158,7 +165,7 @@ form.lead button{border:0;cursor:pointer;font-family:inherit}
     <p class="lead">O colaborador aprende de verdade, do campo ao escritório. O RH acompanha tudo, curso por curso.</p>
     <div class="ctas"><a class="btn main" href="#contato">Agendar demonstração</a><a class="btn ghost" href="#aprender">Ver como funciona</a></div>
     <p class="offer" style="margin-top:20px"><b>Usa os cursos de NR?</b> A plataforma vem sem implantação e sem mensalidade.</p>
-    <p style="margin-top:18px;font-size:14.5px">A EADCorp é a evolução da Gente Mais Digital.</p>
+    <p class="already">Já é aluno ou cliente? <a href="https://eadcorp.com.br/entrar">Entrar na sua academia →</a></p>
   </div>
   <div class="shot"><img src="img/aluno-inicio.jpg" alt="Tela inicial do aluno na EADCorp, com o painel Seu próximo passo começa com você" width="1500" height="664"></div>
 </div></header>
